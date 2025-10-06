@@ -1,0 +1,7 @@
+{
+  "name": "Jarvis Voice Assistant",
+  "description": "A futuristic voice assistant with real-time internet access to answer questions and perform actions. Inspired by Jarvis, it features a sleek, dark interface and voice-activated controls.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
